@@ -7,6 +7,10 @@
   --pink-bright: #e60066;
   --pink-light: #fce8f0;
   --accent-yellow: #f5c542;
+  /* Landing: 3 colors only */
+  --landing-primary: #b91c1c;
+  --landing-neutral: #fafaf9;
+  --landing-dark: #44403c;
 }
 
 @theme inline {
@@ -36,13 +40,13 @@ body {
   font-family: var(--font-bengali), "Noto Sans Bengali", ui-sans-serif, system-ui, sans-serif;
 }
 
-/* Focus styles for accessibility */
+/* Focus styles for accessibility – primary color */
 :focus-visible {
-  outline: 2px solid var(--pink-bright);
+  outline: 2px solid var(--landing-primary);
   outline-offset: 2px;
 }
 
-/* Selection */
+/* Selection – primary color */
 ::selection {
-  background: rgba(230, 0, 102, 0.2);
+  background: rgba(185, 28, 28, 0.12);
 }

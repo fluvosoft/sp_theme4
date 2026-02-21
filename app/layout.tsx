@@ -17,8 +17,8 @@ const notoSerifBengali = Noto_Serif_Bengali({
 });
 
 export const metadata: Metadata = {
-  title: "Saffron Goat Milk Soap | বাংলাদেশের সবচেয়ে জনপ্রিয় সাবান",
-  description: "Saffron Goat Milk Soap – মাত্র ৭ দিনে ত্বক হবে স্পটলেস, দুধের মতো ফর্সা। অর্ডার করুন এখনই।",
+  title: "ছানার কম্বো সন্দেশ | দেশী গরুর দুধের খাঁটি ছানার সন্দেশ",
+  description: "দেশী গরুর দুধের খাঁটি ছানার কম্বো সন্দেশ – এক প্যাকেটে পাঁচ রকমের সন্দেশ। অর্ডার করুন এখনই।",
 };
 
 export default function RootLayout({
@@ -28,7 +28,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="bn" className={`${notoSansBengali.variable} ${notoSerifBengali.variable}`}>
-      <body className="font-body antialiased">
+      <body className="font-body antialiased" suppressHydrationWarning>
         {children}
       </body>
     </html>

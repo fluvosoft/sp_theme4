@@ -1,26 +1,19 @@
-import { THEME } from "./lib/constants";
 import {
   Hero,
-  VideoSection,
-  Features,
-  Pricing,
-  FaqSection,
-  Reviews,
-  Contact,
+  FiveItems,
+  ComboFeatures,
+  WhyChooseUs,
   OrderForm,
   Footer,
 } from "./components/landing";
 
 export default function Home() {
   return (
-    <div className="min-h-screen font-body text-white" style={{ backgroundColor: THEME.pink }}>
+    <div className="min-h-screen font-body text-gray-900 bg-white">
       <Hero />
-      <VideoSection />
-      <Features />
-      <Pricing />
-      <FaqSection />
-      <Reviews />
-      <Contact />
+      <FiveItems />
+      <ComboFeatures />
+      <WhyChooseUs />
       <OrderForm />
       <Footer />
     </div>
